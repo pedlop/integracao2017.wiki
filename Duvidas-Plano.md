@@ -18,3 +18,7 @@ Dúvidas e questionamentos do projeto do grupo
 ### Marcos Vinicius Ribeiro silva
 #### Questões:
 > * Na especificação do projeto, quando se trata de: **Não é permitido o uso de plugins.** (especificação 2), o que seriam plugins ?? Os frameworks também seriam incluídos como CSS e Bootstrap?
+-----
+### Guilherme Alves Rosa e Silva
+#### Questões:
+> * Não se aplica. 
