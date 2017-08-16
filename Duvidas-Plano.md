@@ -13,7 +13,7 @@ Dúvidas e questionamentos do projeto do grupo
 -----
 ### Pedro Victor de Almeida Lopes
 #### Questões:
-> *
+> * Não se aplica.
 -----
 ### Marcos Vinicius Ribeiro silva
 #### Questões:
