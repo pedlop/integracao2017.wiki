@@ -1,0 +1,6 @@
+Área de conhecimento da Engenharia de Software segundo o SWEBOK (Versão 3)
+------
+
+### 1. Requisitos de Software
+#### Breve resumo:
+> * A área de conhecimento Requisitos de Software está dentre um dos mais importantes pilares para se construir um software com a qualidade esperada do profissional, assim como é possível falar que falhas em requisitos estão entre as principais razões para o fracasso em um projeto. Estão presentes nesta área de conhecimento a elicitação, análise, especificação, e validação dos requisitos do software, assim como o gerenciamento dos mesmos durante todo o ciclo de vida do produto de software em questão. A Engenharia de Requisitos (processo que engloba as atividades necessárias para a criação de um documento de requisitos e sua manutenção no decorrer do projeto) apoia o engenheiro de software no sentido de melhor compreensão do problema que será trabalhado, incluindo um conjunto de tarefas que permitem visualizar o impacto do software sobre o negócio, do que o cliente quer, e de como os usuários finais vão interagir com o produto final.
