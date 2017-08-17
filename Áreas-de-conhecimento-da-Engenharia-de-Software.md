@@ -8,3 +8,7 @@
 ### 2. Design de Software
 #### Breve resumo:
 * A área de conhecimento Design de Software diz respeito sobre todo o processo de definição da arquitetura, componentes, interfaces, e também várias outros aspectos essenciais para a construção de um software de qualidade. Nessa área toda a estrutura inicial do software, que servirá de base para o mesmo em etapas mais avançadas, é pensada e criada a partir da análise dos requisitos. Esta é uma etapa extremamente burocrática, mas que pode trazer frutos, seja na fase de construção do software, em sua manutenção, nos testes, entre outros. Um tempo maior que o esperado pode ser utilizado nesta etapa, mas todo esse tempo é recompensado nas etapas futuros vindas de uma boa organização da estrutura base do projeto.
+
+### 3. Construção de Software
+#### Breve resumo:
+* A área de conhecimento Construção de Software diz respeito sobre a construção de fato do software, combinando codificação, procedimentos como verificação, testes unitários, teste de integração e debugging. Essa área está fortemente ligada à área anterior, o Design de Software, uma vez que é realizado a construção do projeto a partir do que foi definido da arquitetura, dos componentes, interfaces, toda a estrutura que foi criada anteriormente com o intuito de auxiliar os desenvolvedores para que caminho tomar. A Construção de Software também é fortemente ligada com a próxima área de conhecimento, Teste de Software, uma vez que esta é auxiliada pela segunda utilizando vários de seus conceitos.
