@@ -23,4 +23,4 @@
   
 ### 6. Gerência de Configuração de Software
 #### Breve resumo:
-* 
+* Um sistema pode ser definido como uma combinação de elementos interativos organizados para atingir um objetivo. A configuração de um sistema são suas características físicas e funcionais de hardware ou software, que são definidas na especificação técnica do produto. A Gerência de Configuração pode ser entendida como a disciplina de identificar a configuração de um sistema em diferentes momentos com o propósito de controlar sistematicamente as mudanças nas configurações e manter a integridade e rastreabilidade de tais configurações pelo ciclo de vida do sistema.
