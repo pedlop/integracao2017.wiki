@@ -11,4 +11,16 @@
 
 ### 3. Construção de Software
 #### Breve resumo:
-* A área de conhecimento Construção de Software diz respeito sobre a construção de fato do software, combinando codificação, procedimentos como verificação, testes unitários, teste de integração e debugging. Essa área está fortemente ligada à área anterior, o Design de Software, uma vez que é realizado a construção do projeto a partir do que foi definido da arquitetura, dos componentes, interfaces, toda a estrutura que foi criada anteriormente com o intuito de auxiliar os desenvolvedores para que caminho tomar. A Construção de Software também é fortemente ligada com a próxima área de conhecimento, Teste de Software, uma vez que esta é auxiliada pela segunda utilizando vários de seus conceitos.
+* A área de conhecimento Construção de Software diz respeito sobre a construção de fato do software, combinando codificação, procedimentos como verificação, testes unitários, teste de integração e debugging. Essa área está fortemente ligada à área anterior, o Design de Software, uma vez que é realizado a construção do projeto a partir do que foi definido da arquitetura, dos componentes, interfaces, toda a estrutura que foi criada anteriormente com o intuito de auxiliar os desenvolvedores para que caminho tomar. A Construção de Software também é fortemente ligada com a próxima área de conhecimento, Teste de Software, uma vez que esta é auxiliada pela segunda utilizando vários de seus conceitos.  
+  
+### 4. Teste de Software
+#### Breve resumo:  
+* Teste de software consiste na dinâmica de verificação, onde o programa deve apresentar o comportamento esperado em um conjunto finito de casos de teste, escolhidos para representar o "comum" dentro do domínio do problema. A importância desta área vem sendo mais reconhecida com o passar dos anos, de forma que a atividade de teste deixou de ser iniciada apenas após a codificação para detecção de bugs. Testes são importantes durante todo o ciclo de criação e manutenção de um software.
+  
+### 5. Manutenção de Software
+#### Breve resumo:  
+* Os esforços do desenvolvimento de software resultam em um produto que satisfaz os requisitos do usuário. Contudo, o produto de software deve mudar ou evoluir. Uma vez em produção, defeitos são descobertos, o ambiente de produção muda e novos requisitos de usuário surgem. A fase de manutenção de software começa seguindo o período de garantia e o suporte pós-implementação, mas as atividades de manutenção ocorrem bem mais cedo. A manutenção é uma parte fundamental no ciclo de vida de um software, mas recebe a devida atenção que outras fases recebem. Historicamente, o desenvolvimento de software tem uma prioridade maior que a manutenção em muitas empresas, mas isso está sendo transformado.
+  
+### 6. Gerência de Configuração de Software
+#### Breve resumo:
+* 
