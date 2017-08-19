@@ -22,3 +22,9 @@ Dúvidas e questionamentos do projeto do grupo
 ### Guilherme Alves Rosa e Silva
 #### Questões:
 > * Não se aplica. 
+  
+-----
+### Igor Queiroz Silva
+#### Questões:
+> * Não se aplica.
+-----
