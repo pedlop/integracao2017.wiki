@@ -36,3 +36,11 @@
 ### 9. Modelos e métodos de engenharia de software
 #### Breve resumo:
 * Os modelos e métodos propõe uma estrutura para a engenharia de software, com a finalidade de tornar essa atividade sistemática e repetível. A utilização de modelos dão uma panorama de abordagem para a resolução do problema, notação e procedimentos para construção e análise. Os métodos fornecem uma abordagem a especificação, projeto, construção, teste e verificação de forma sistemática.
+
+### 14. Fundamentos Matemáticos
+#### Breve resumo:
+* Os fundamentos matemáticos são uma área de conhecimento (KA) que ajuda engenheiros de software a compreender a lógica, que por sua vez é traduzida em código de linguagem de programação. A matemática é o foco principal nesta área de conhecimento e é bastante diferente da aritmética comum, onde os números são tratados e discutidos. Já na engenharia de software a lógica e raciocínio são a essência da matemática que o engenheiro de software deve abordar.
+
+### 15. Fundamentos da Engenharia
+#### Breve resumo:
+* Este seção descreve algumas habilidades e técnicas fundamentais da engenharia que são úteis para um engenheiro de software. O foco está em tópicos que suportam outras áreas de conhecimento. Nesta seção mostra que é cada vez mais evidente que a Engenharia de software é uma disciplina de engenharia que é baseada em conhecimentos e habilidades comuns para todas as disciplinas de engenharia. Esta área de conhecimento (KA) preocupa-se com os fundamentos de engenharia que aplicam-se a engenharia de software e outras técnicas de engenharia. Os tópicos desta área de conhecimento incluem métodos empíricos, técnicas experimentais, análise estatística, medição, desenhos, modelagem, prototipagem e simulação. A aplicação desse conhecimento permitirá os Engenheiros de software desenvolverem e manterem softwares de forma mais eficiente e eficaz.
