@@ -24,3 +24,7 @@
 ### 6. Gerência de Configuração de Software
 #### Breve resumo:
 * Um sistema pode ser definido como uma combinação de elementos interativos organizados para atingir um objetivo. A configuração de um sistema são suas características físicas e funcionais de hardware ou software, que são definidas na especificação técnica do produto. A Gerência de Configuração pode ser entendida como a disciplina de identificar a configuração de um sistema em diferentes momentos com o propósito de controlar sistematicamente as mudanças nas configurações e manter a integridade e rastreabilidade de tais configurações pelo ciclo de vida do sistema.
+
+### 7. Gerência de engenharia de software
+#### Breve resumo:
+* É a área responsável por gerenciar as atividades de engenharia de software, planejando, coordenando, medindo, monitorando, controlando e reportando, com fim de garantir que o produto de software e os serviços da engenharia de software se deem de forma eficiente e eficaz. É baseado em sete tópicos: Iniciação e definição de escopo, Planejamento de projeto de software, Acompanhamento de projeto, Revisão e avaliação, fechamento, medição de engenharia de software, e Ferramentas de gerenciamento.
