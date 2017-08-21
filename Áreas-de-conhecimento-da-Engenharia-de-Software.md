@@ -33,4 +33,6 @@
 #### Breve resumo:
 * Um processo de engenharia consiste em um conjunto de atividades que transformam entradas em algo desejado enquanto consome recursos, nesta linha, o processo de engenharia de software se baseia em atividades executadas para desenvolver, manter e operar softwares, bem como requisitos, design, construção, teste gerência da configuração e outros processos da engenharia de software. Estes processos são especificados para facilitar o entendimento, comunicação, coordenação, para ajudar a gerência dos projetos, medir, melhorar e prover uma base para automação do processo.
 
-
+### 9. Modelos e métodos de engenharia de software
+#### Breve resumo:
+* Os modelos e métodos propõe uma estrutura para a engenharia de software, com a finalidade de tornar essa atividade sistemática e repetível. A utilização de modelos dão uma panorama de abordagem para a resolução do problema, notação e procedimentos para construção e análise. Os métodos fornecem uma abordagem a especificação, projeto, construção, teste e verificação de forma sistemática.
