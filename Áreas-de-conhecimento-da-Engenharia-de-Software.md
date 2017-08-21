@@ -28,3 +28,9 @@
 ### 7. Gerência de engenharia de software
 #### Breve resumo:
 * É a área responsável por gerenciar as atividades de engenharia de software, planejando, coordenando, medindo, monitorando, controlando e reportando, com fim de garantir que o produto de software e os serviços da engenharia de software se deem de forma eficiente e eficaz. É baseado em sete tópicos: Iniciação e definição de escopo, Planejamento de projeto de software, Acompanhamento de projeto, Revisão e avaliação, fechamento, medição de engenharia de software, e Ferramentas de gerenciamento.
+
+### 8. Processo de engenharia de software
+#### Breve resumo:
+* Um processo de engenharia consiste em um conjunto de atividades que transformam entradas em algo desejado enquanto consome recursos, nesta linha, o processo de engenharia de software se baseia em atividades executadas para desenvolver, manter e operar softwares, bem como requisitos, design, construção, teste gerência da configuração e outros processos da engenharia de software. Estes processos são especificados para facilitar o entendimento, comunicação, coordenação, para ajudar a gerência dos projetos, medir, melhorar e prover uma base para automação do processo.
+
+
