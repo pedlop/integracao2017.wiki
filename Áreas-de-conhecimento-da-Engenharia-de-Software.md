@@ -46,6 +46,17 @@
 * A área de prática profissional de engenharia de software está preocupada com o conhecimento, habilidades e atitudes que os engenheiros de software devem possuir para desempenhar um papel de forma profissional, responsável e ética, até por que o contato direto com esses softwares faz com a qualidade deles reflita na nossa qualidade de vida e na harmonia da sociedade. O termo prática profissional refere-se ao supracitado, e ainda, da forma que se conduz um serviço, assim como da maneira que o critério utilizado em sua condução são capazes de se transformar em um serviço e como esse serviço torna-se algo. Esse processo envolve profissionalismo, credibilidade, análise das características pessoais do desenvolvedor, e licenças, além da observância de códigos de ética e de seguir uma conduta profissional.
 Portanto, tem-se que os engenheiros de software se apoiam nas suas habilidades de apresentação não só do software, mas de si mesmos e de como demonstram conhecer determinado assunto.
 
+### 12. Engenharia Econômica para Software
+#### Breve resumo:
+* Economia de engenharia de software é sobre fazer decisões relacionadas à engenharia de software em contexto do negócio. O sucesso de um produto de software, serviço e solução depende do bom negócio gestão. No entanto, em muitas empresas e organizações, relações comerciais de software para desenvolvimento de software e engenharia permanecem vago. Esta área de conhecimento fornece uma visão geral sobre economia de engenharia de software.
+Economia é o estudo de valor, custos, recursos e sua relação em um determinado contexto ou situação. Na disciplina de engenharia de software, as atividades têm custos, mas o resultado o próprio software possui atributos econômicos também.
+Economia de engenharia de software fornece uma maneira estudar os atributos de software e software processos de forma sistemática que os relaciona a medidas econômicas. Essas medidas econômicas pode ser pesado e analisado ao tomar decisões que estão dentro do escopo de uma organização de software e aqueles dentro do escopo integrado de um todo produtor ou adquirente de negócios.
+
+### 13. Fundamentos de Computação
+#### Breve resumo:
+* O escopo do conhecimento da área de fundamentos da computação engloba o desenvolvimento e ambiente operacional em que o software evolui e executa. Porque nenhum software pode existir no vácuo ou correr sem um computador, o núcleo desse ambiente é o computador e são vários componentes. Conhecimento sobre o computador e seus princípios subjacentes de hardware e o software serve como uma estrutura cuja engenharia de software está ancorada. Assim, tudo engenheiros de software devem ter um bom entendimento dos fundamentos da computação.
+Geralmente, aceita-se que a engenharia de software baseia-se na ciência da computação. Por exemplo, "Software Engineering 2004: Curriculum Diretrizes para Graduação Programas em Engenharia de Software" claramente afirma: "Um aspecto particularmente importante é que engenharia de software baseia-se em ciência da computação e matemática".
+
 ### 14. Fundamentos Matemáticos
 #### Breve resumo:
 * Os fundamentos matemáticos são uma área de conhecimento (KA) que ajuda engenheiros de software a compreender a lógica, que por sua vez é traduzida em código de linguagem de programação. A matemática é o foco principal nesta área de conhecimento e é bastante diferente da aritmética comum, onde os números são tratados e discutidos. Já na engenharia de software a lógica e raciocínio são a essência da matemática que o engenheiro de software deve abordar.
