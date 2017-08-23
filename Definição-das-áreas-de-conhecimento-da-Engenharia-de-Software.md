@@ -54,6 +54,12 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Aposentadoria
 * Ferramentas de Manutenção de Software
   
-### 6. Gerência de Configuração de Software  
+### 6. Gerência de Configuração de Software (GCS) 
 #### Tópicos:
+* Gerência do Processo de GCS
+  * Contexto Organizacional de GCS
+  * Restrições e Orientações para  o Processo de GCS
+  * Planejamento de GCS
+  * Plano de GCS
+  * Monitoramento de GCS
 *
