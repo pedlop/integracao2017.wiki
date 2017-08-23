@@ -62,4 +62,21 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Planejamento de GCS
   * Plano de GCS
   * Monitoramento de GCS
-*
+* Identificação em Gerência de Configuração
+  * Identificando Itens a Serem Controlados
+  * Biblioteca de Software
+* Controle de Configuração de Software
+  * Requisitando, Avaliando e Aprovando Mudanças de Software
+  * Implementando Mudanças de Software
+  * Desvios e Renúncias
+* Contabilidade do Estado de Gerência de Configuração
+  * Informação do Estado de Gerência de Configuração
+  * Relatório de Estado de Gerência de Configuração
+* Auditoria de Configuração de Software
+  * Auditoria Funcional de Configuração de Software
+  * Auditoria Física de Configuração de Software
+  * Auditorias em Processo de uma Baseline de Software
+* Gerência de Lançamento de Software e Entrega
+  * Construção de Software
+  * Gerenciamento de Lançamento
+* Ferramentas de Gerência de Configuração de Software
