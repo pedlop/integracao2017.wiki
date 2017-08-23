@@ -24,6 +24,22 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Design arquitetônico e alocação de requisitos
   * Negociação de requisitos
   * Análises formais
+* Especificação de requisitos
+  * Documento de definições do sistema
+  * Especificação de requisitos do sistema
+  * Especificação de requisitos do software
+* Validação de requisitos
+  * Revisões dos requisitos
+  * Prototipação
+  * Validação do modelo
+  * Testes de aceitação
+* Considerações práticas
+  * Natureza iterativa do processo de requisitos
+  * Gerenciamento de mudanças
+  * Atributos de requisitos
+  * Rastreamento de requisitos
+  * Requisitos de medição
+* Ferramentas de requisitos de software
 
 ### 2. Design de Software
 #### Tópicos:
