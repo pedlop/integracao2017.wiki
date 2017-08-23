@@ -30,3 +30,30 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Categorias das Ferramentas  
   
 ### 5. Manutenção de Software  
+#### Tópicos:
+* Fundamentos de Manutenção de Software
+  * Definições e Terminologia
+  * Natureza da Manutenção
+  * Necessidade de Manutenção
+  * Maioria dos Custos de Manutenção
+  * Evolução de Software
+  * Categorias de Manutenção
+* Problemas Chave da Manutenção
+  * Problemas Técnicos
+  * Problemas Gerenciais
+  * Estimativa de Custo de Manutenção
+  * Métricas de Manutenção de Software
+* Processo de Manutenção
+  * Processo de Manutenção
+  * Atividades de Manutenção
+* Técnicas de Manutenção
+  * Compreensão do Programa
+  * Reengenharia
+  * Engenharia Reversa
+  * Migração
+  * Aposentadoria
+* Ferramentas de Manutenção de Software
+  
+### 6. Gerência de Configuração de Software  
+#### Tópicos:
+*
