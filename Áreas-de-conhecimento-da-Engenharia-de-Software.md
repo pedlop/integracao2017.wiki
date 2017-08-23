@@ -16,6 +16,12 @@
 ### 4. Teste de Software
 #### Breve resumo:  
 * Teste de software consiste na dinâmica de verificação, onde o programa deve apresentar o comportamento esperado em um conjunto finito de casos de teste, escolhidos para representar o "comum" dentro do domínio do problema. A importância desta área vem sendo mais reconhecida com o passar dos anos, de forma que a atividade de teste deixou de ser iniciada apenas após a codificação para detecção de bugs. Testes são importantes durante todo o ciclo de criação e manutenção de um software.
+#### Tópicos:
+* Fundamentos de Teste de Software 
+  * Terminologia relacionada a testes
+  * Problemas Chave
+  * Relação com outras atividades de Teste
+
   
 ### 5. Manutenção de Software
 #### Breve resumo:  
