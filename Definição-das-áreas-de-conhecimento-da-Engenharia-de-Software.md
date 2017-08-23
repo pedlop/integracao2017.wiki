@@ -1,5 +1,35 @@
 Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBOK (Versão 3)
 ------
+
+### 1. Requisitos de Software
+#### Tópicos:
+* Fundamentos dos Requisitos de Software 
+  * Definição de um requisito de software
+  * Produto e processo de requisitos
+  * Requisitos funcionais e não funcionais
+  * Propriedades emergentes
+  * Requisitos quantificáveis
+  * Requisitos de software e requisitos de sistema
+* Processo de Requisitos
+  * Modelos de processo
+  * Atores do processo
+  * Gerenciamento e suporte ao processo
+  * Qualidade e aprimoramento do processo
+* Elicitação de Requisitos
+  * Fonte de requisitos
+  * Técnicas de elicitação
+* Análises de Requisitos
+  * Classificação dos requisitos
+  * Modelagem conceitual
+  * Design arquitetônico e alocação de requisitos
+  * Negociação de requisitos
+  * Análises formais
+
+### 2. Design de Software
+#### Tópicos:
+
+### 3. Construção de Software
+#### Tópicos:
   
 ### 4. Teste de Software  
 #### Tópicos:
