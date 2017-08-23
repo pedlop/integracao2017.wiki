@@ -22,3 +22,11 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
 * Métricas Relacionada a Teste
   * Avaliação do Programa sob Teste
   * Avaliação dos Testes Executados
+* Processo de Teste
+  * Considerações Práticas
+  * Atividades de Teste
+* Ferramentas de Teste de Software
+  * Ferramentas de Apoio a Testes
+  * Categorias das Ferramentas  
+  
+### 5. Manutenção de Software  
