@@ -139,3 +139,18 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Construção de Software
   * Gerenciamento de Lançamento
 * Ferramentas de Gerência de Configuração de Software
+
+### 14. Fundamentos Matemáticos 
+#### Tópicos:
+* Conjuntos, Relações, Funções
+* Lógica Básica
+* Técnicas de Comprovação
+* Noções básicas de Contagem
+* Gráficos e Árvores
+* Probabilidade Discreta
+* Máquina de Estados Finito
+* Gramáticas
+* Precisões Numéricas
+* Precisão Numérica, Precisão, e Erros
+* Teoria Numérica
+* Estrutura Algébrica
