@@ -56,6 +56,28 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Manipulação de erros e exceções e tolerância a falhas
   * Interação e apresentação
   * Segurança
+* Arquitetura e estrutura de software
+  * Estrutura arquitetural e pontos de vista
+  * Estilos de arquitetura
+  * Padrões de projeto
+  * Decisões de design de projeto
+  * Famílias de programas e frameworks
+* Design de interface de usuário
+  * Princípios gerais de interface de usuário
+  * Problemas de design de interface de usuário
+  * Modalidades do design da interação do usuário
+  * Apresentação do design de informação
+  * Processo de design da interação do usuário
+  * Localização e internacionalização
+  * Modelos conceituais e metáforas
+* Evolução e análise da qualidade do design de software
+  * Atributos de qualidade
+  * Análises da qualidade e técnicas de avaliação
+  * Medições
+* Notações de design de software
+  * Descrições estruturais (visões estáticas)
+  * Descrições comportamentais (visões dinâmicas)
+* Métodos e estratégias de design de software
 
 ### 3. Construção de Software
 #### Tópicos:
