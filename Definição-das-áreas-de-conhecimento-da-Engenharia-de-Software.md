@@ -154,3 +154,13 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
 * Precisão Numérica, Precisão, e Erros
 * Teoria Numérica
 * Estrutura Algébrica
+
+### 15. Fundamentos da Engenharia 
+#### Tópicos:
+* Métodos Empíricos e Técnincas Experimentais
+* Análise Estatistica
+* Medição
+* Design de Engenharia 
+* Modelagem, Simulação e Prototipagem
+* Padrões
+* Análise da Causa Raiz
