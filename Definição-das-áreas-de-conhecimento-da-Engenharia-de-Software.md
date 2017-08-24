@@ -78,6 +78,13 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Descrições estruturais (visões estáticas)
   * Descrições comportamentais (visões dinâmicas)
 * Métodos e estratégias de design de software
+  * Estratégias gerais
+  * Design orientado para função (estruturado)
+  * Design orientado a objeto
+  * Design centrado na estrutura de dados
+  * Design baseado em componente (CBD)
+  * Outros métodos
+* Ferramentas de design de software
 
 ### 3. Construção de Software
 #### Tópicos:
