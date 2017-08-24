@@ -43,6 +43,19 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
 
 ### 2. Design de Software
 #### Tópicos:
+* Fundamentos de design de software
+  * Fundamentos gerais do design
+  * Contexto do design de software
+  * Processo de design de software
+  * Princípios do design de software
+* Problemas chaves no design de software
+  * Concorrência
+  * Controle e manipulação de eventos
+  * Persistência de dados
+  * Distribuição de components
+  * Manipulação de erros e exceções e tolerância a falhas
+  * Interação e apresentação
+  * Segurança
 
 ### 3. Construção de Software
 #### Tópicos:
