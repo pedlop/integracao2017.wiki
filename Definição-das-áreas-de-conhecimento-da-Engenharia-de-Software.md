@@ -88,6 +88,35 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
 
 ### 3. Construção de Software
 #### Tópicos:
+* Fundamentos da Construção de Software
+  * Minimização de Complexidade
+  * Antecipando Mudanças
+  * Construção para Verificação
+  * Reuso
+  * Padrões em Construção
+* Gerenciamento de Construções
+  * Modelos de Ciclo de Vida em Construção
+  * Planejamento de Construção
+  * Medição de Construção
+* Considerações Práticas
+  * Design de Construção
+  * Linguagens de Construção
+  * Codificação
+  * Teste de Construção
+  * Construção para Reuso
+  * Construção com Reuso
+  * Qualidade de Construção
+  * Integração
+* Tecnologias de Construção
+  * Uso e Desgin da API
+  * Problemas Orientados a Objeto em Tempos de Execução
+  * Parametrização e Genéricos
+  * Asserções, Design por Contrato, e Programação Defensiva
+  * Manipulação de Erros, Manipulação de Exeções e Tolerancia a falha
+  * Modelos Executáveis
+  * Técnicas de COnstrução Orientadas a Mesa e Baseadas no Estado
+  * Internacionalização e Configuração em Tempo de Configuração
+  *   
   
 ### 4. Teste de Software  
 #### Tópicos:
