@@ -234,8 +234,50 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
 * Gerenciamento de ferramentas de Engenharia de Software
 
 
-### 8. 
+### 8. Processo de Engenharia de Software
 #### Tópicos:
+* Definição do processo de software
+  * Gerência de processo de software
+  * Infraestrutura de processo de software
+* Ciclo de vida de Software
+  * Categorias de processo de software
+  * Modelos de ciclo de vida
+  * Adaptações do processo de software
+  * Considerações práticas
+* Avaliação e melhoria do Processo de Software
+  * Modelos de avaliação de processo
+  * Métodos de avaliação de processo
+  * Modelos de melhoria de processo
+  * Métodos de avaliação contínua e escalonada de processo
+* Medição de software
+  * Medição de produto e processo de software
+  * Qualidade dos resultados da medição
+  * Modelos de informação de software
+* Ferramentas de processo de engenharia de software
+
+### 9. Modelos e Métodos de Engenharia de Software
+#### Tópicos:
+* Modelagem
+  * Princípios de modelagem
+  * Propriedades e expressão de modelo
+  * Sintaxes, semântica e práticas
+  * pré-condições e pós-condições e invariantes
+* Tipos de modelos
+  * Modelagem de informação
+  * Modelagem comportamental
+  * Modelagem de Estrutura
+* Análise de modelos
+  * Análise de integralidade
+  * Análise de consistência
+  * Análise de correção
+  * Rastreabilidade
+  * Análise de interação
+* Métodos de Engenharia de Software
+  * Métodos heurísticos
+  * Métodos formais
+  * Métodos de prototipagem
+  * Métodos ágeis
+
 
 ### 10. Qualidade de Software
 #### Tópicos:
