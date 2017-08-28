@@ -198,6 +198,46 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Gerenciamento de Lançamento
 * Ferramentas de Gerência de Configuração de Software
 
+
+### 7. Gerência de Engenharia de Software 
+#### Tópicos:
+* Iniciação e definição do escopo
+  * Definição e negociação de requisitos
+  * Análise de viabilidade
+  * Processo para revisão e revisão de Requisitos
+* Plano de projeto de software
+  * Planejamento de processo
+  * Definir entregáveis
+  * Estimar esforço, custo e calendário
+  * Alocação de recursos
+  * Gerenciamento de riscos
+  * Gerência da qualidade
+  * Gerência de planejamento
+* Promulgação de projeto de software
+  * Implementação dos planos
+  * Gerenciamento de aquisição e contrato de recursos
+  * Implementação do processo de medição
+  * Processo de acompanhamento
+  * Processo de controle
+  * Relatórios
+* Revisão e Avaliação
+  * Determinando satisfação dos requisitos
+  * Revisando e avaliando performance
+* Encerramento
+  * Definir fechamento
+  * Encerrar atividades
+* Medição de engenharia de software
+  * Estabelecer e sustentar comprometimento com medição
+  * Planejar o processo de medição
+  * Realizar processo de medição
+  * Avaliar gerenciamento
+* Gerenciamento de ferramentas de Engenharia de Software
+
+
+### 8. 
+#### Tópicos:
+
+
 ### 12. Economia na Engenharia de Software
 #### Tópicos: 
 * Fundamentos da Economia na Engenharia de software
