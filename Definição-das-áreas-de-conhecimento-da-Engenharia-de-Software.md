@@ -237,6 +237,49 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
 ### 8. 
 #### Tópicos:
 
+### 10. Qualidade de Software
+#### Tópicos:
+* Fundamentos de qualidade do software
+  * Cultura e ética de engenharia de software
+  * Custos e valores de qualidade
+  * Modelos e características de qualidade
+  * Melhoria da qualidade do software
+  * Segurança de software
+* Processo de gerenciamento de qualidade de software
+  * Garantia de qualidade de software
+  * Verificação e Validação
+  * Revisão e Auditoria
+* Considerações Práticas
+  * Requisitos de qualidade de software
+  * Caracterização de defeito
+  * Medição de qualidade de software
+  * Técnicas de gerenciamento de qualidade de software
+* Ferramentas de qualidade de software
+
+### 11. Prática profissional de engenharia de software
+#### Tópicos:
+* Profissionalismo
+  * Acreditação, certificação e licenciamento
+  * Códigos de ética e conduta profissional
+  * Natureza e papel das sociedades profissionais
+  * Natureza e papel dos padrões de engenharia de software
+  * Impacto econômico do software
+  * Contratos de trabalho
+  * Questões legais
+  * Documentação
+  * Análise de compensação
+* Dinâmica de grupo e psicologia
+  * Dinâmica de trabalho em equipes / grupos
+  * Cognição individual
+  * Lidar com a complexidade do problema
+  * Interagindo com as partes interessadas
+  * Lidar com incerteza e ambiguidade
+  * Lidando com ambientes multiculturais
+* Habilidades de comunicação
+  * Leitura, compreensão e síntese
+  * Escrita
+  * Time e Grupo de comunicação
+  * Habilidades de apresentação
 
 ### 12. Economia na Engenharia de Software
 #### Tópicos: 
