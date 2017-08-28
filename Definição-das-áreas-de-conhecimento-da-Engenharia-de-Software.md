@@ -198,6 +198,61 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Gerenciamento de Lançamento
 * Ferramentas de Gerência de Configuração de Software
 
+### 12. Economia na Engenharia de Software
+#### Tópicos: 
+* Fundamentos da Economia na Engenharia de software
+  * Finança
+  * Contabilidade
+  * Controladoria
+  * Fluxo de Caixa
+  * Processos de tomada de decisão
+  * Estimativa
+  * Inflação
+  * Depreciação
+  * Tributação
+  * Valor de tempo do dinheiro
+  * Eficiência
+  * Eficácia
+  * Produtividade
+* Ciclo de vida da Economia
+  * Produto
+  * Projeto
+  * Programa
+  * Portfólio
+  * Ciclo de vida do Produto
+  * Ciclo de vida do Projeto
+  * Propostas
+  * Decisão de investimentos
+  * Planejamento horizontal
+  * Preço e preço
+  * Medição do desempenho
+  * Gestão de valor obtida
+  * Decisões de rescisão
+  * Decisões de substituição e aposentadoria
+* Risco e incerteza
+  * Metas, estimativas e planos
+  * Técnicas de Estimativa
+  * Enfrentando Incerteza
+  * Priorização
+  * Decisões sob Risco
+  * Decisões sob Incerteza
+* Métodos de Analise Econômica
+  * Análise de Decisões com Fins Lucrativos
+  * Taxa de retorno mínima aceitável
+  * Retorno do Investimento
+  * Retorno do Capital Empregado
+  * Análise de Custo-Benefício
+  * Análise de Custo-eficácia
+  * Análise de equilíbrio
+  * Caso de negócio
+  * Avaliação de atributos múltiplos
+  * Análise de Otimização
+* Considerações Práticas
+  * O princípio "bom o suficiente"
+  * Economia livre de fricção
+  * Ecossistemas
+  * Desligamento e terceirização
+
 ### 14. Fundamentos Matemáticos 
 #### Tópicos:
 * Conjuntos, Relações, Funções
