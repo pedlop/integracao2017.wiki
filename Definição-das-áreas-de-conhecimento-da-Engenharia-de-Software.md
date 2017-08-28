@@ -378,6 +378,26 @@ Definição das áreas de conhecimento da Engenharia de Software segundo o SWEBO
   * Ecossistemas
   * Desligamento e terceirização
 
+### 13. Fundamentos da Computação
+#### Tópicos:
+* Técnicas de resolução de problemas
+* Abstração
+* Fundamentos da Programação
+* Noções básicas de linguagem de programação
+* Ferramentas e técnicas de depuração
+* Estrutura de dados e representação
+* Algoritmos e complexidade
+* Conceito básico de um sistema
+* Organização de computadores
+* Princípios básicos dos sistemas operacionais
+* Princípios básicos do compilador
+* Princípios básicos de base de dados e gerenciamento de dados
+* Noções básicas de comunicações de rede
+* Computação paralela e distribuída
+* Fatores humanos do usuário básico
+* Fatores humanos do desenvolvedor básico
+* Desenvolvimento e manutenção de software seguro
+
 ### 14. Fundamentos Matemáticos 
 #### Tópicos:
 * Conjuntos, Relações, Funções
