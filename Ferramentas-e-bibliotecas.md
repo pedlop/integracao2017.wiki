@@ -4,11 +4,16 @@
 
 Para o desenvolvimento do projeto serão utilizadas ferramentas para auxiliar na Gerência do Projeto e na construção do software. As seguintes tecnologias serão utilizadas:
 
+**Linguagem de Programação & Frameworks:**
+- [Angular 4](https://angular.io/) - _Framework JavaScript open-source, mantido pelo Google, que auxilia na execução de single-page applications._
+- [Java](https://www.oracle.com/java/index.html) - _Linguagem de programação interpretada orientada a objetos._
+- [Boostrap](http://getbootstrap.com/) - _Framework front-end para criar facilmente de forma ágil projetos web responsivos e mobile-first. ._
+- [HTML 5](https://www.w3schools.com/html/html5_intro.asp) - _HTML5 é a mais recente evolução do padrão que define o HTML._
+- [CSS 3](https://www.w3schools.com/css/css3_intro.asp) - _CSS3 é a segunda mais nova versão das famosas Cascading Style Sheets (ou simplesmente CSS), onde se define estilos para páginas web com efeitos de transição, imagem, e outros, que dão um estilo novo às páginas Web 2.0 em todos os aspectos de design do layout. (https://pt.wikipedia.org/wiki/CSS3)_
+
 **IDE(s):**
-- [IntelliJ](https://www.jetbrains.com/idea/) - _Ambiente de desenvolvimento integrado Java (IDE) para o desenvolvimento de software de computador._
 - [Eclipse](https://eclipse.org/) - _IDE para desenvolvimento Java, porém suporta várias outras linguagens a partir de plugins como C/C++, PHP, ColdFusion, Python, Scala e plataforma Android._
 - [Visual Studio Code](https://code.visualstudio.com/) - _Editor de código fonte leve mas poderoso que funciona em seu desktop e está disponível para Windows, macOS e Linux._
-- [Atom](https://atom.io/) - _Editor de texto que é moderno, acessível, mas hackable para o núcleo - uma ferramenta que você pode personalizar para fazer qualquer coisa, mas também usar de forma produtiva sem nunca tocar em um arquivo de configuração._
 
 **Gerência de Projeto/Configuração e Comunicação da Equipe:**
 - [Trello](https://trello.com/) - _Controle de atividades (Pendentes, em execução e realizadas)._
