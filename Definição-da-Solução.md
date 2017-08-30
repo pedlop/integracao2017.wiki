@@ -11,5 +11,8 @@ A primeira camada consiste em uma exposição de notícias relevantes sobre a En
 
 A segunda camada se baseia na apresentação dos dados do curso, como disciplinas e áreas de conhecimento, em acordo com os tópicos do SWEBOK V3.0. Tais informações serão exibidas em gráficos interativos.
 
+## Camada 3
+A terceira camada mostrará resumos das ementas do PPC de modo menos formal. Com a finalidade de mostrar aos interessados as informações mais minuciosas de cada disciplina a ser cursada.
+
 
 [Protótipo](https://github.com/pedlop/integracao2017/blob/master/Projeto/DefinicaoDaSolucao/Prototipos/PrototipoPrimeiraCamada.pdf)
