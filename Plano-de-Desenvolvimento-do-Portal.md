@@ -18,6 +18,7 @@
 **_Marcos:_**
 * 12/09/2017
 * 19/09/2017
+  * Cada integrante deve construir um protótipo da 3° camada.
 * 26/09/2017
 * 03/10/2017
 * 24/10/2017
