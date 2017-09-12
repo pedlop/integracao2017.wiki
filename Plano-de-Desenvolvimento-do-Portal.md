@@ -36,4 +36,9 @@
 
 |Papel    |Responsável|
 |---------|-------|
-|Arquiteto|Lucas Vinicios|
+|Gerente de Projeto|Pedro Victor|
+|Gerente de Configuração|Marcos Vinicius|
+|Arquiteto de Software|Lucas Vinicius|
+|Engenheiro de Requisitos|Guilherme Alves|
+|Desenvolvimento|João Henrique|
+|Verificação e Validação|Igor Queiroz|
