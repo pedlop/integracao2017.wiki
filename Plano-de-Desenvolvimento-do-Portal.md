@@ -19,7 +19,7 @@
 * 12/09/2017
   * Entrega da estrutura de componentes.
 * 19/09/2017
-  * Cada integrante deve construir um protótipo da 3° camada.
+  * Construção de um protótipo da 3° camada por cada integrante do grupo.
 * 26/09/2017
 * 03/10/2017
 * 24/10/2017
