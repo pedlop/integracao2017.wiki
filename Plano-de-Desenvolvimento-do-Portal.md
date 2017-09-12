@@ -17,6 +17,7 @@
 
 **_Marcos:_**
 * 12/09/2017
+  * Entrega da estrutura de componentes.
 * 19/09/2017
   * Cada integrante deve construir um protótipo da 3° camada.
 * 26/09/2017
