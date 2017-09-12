@@ -1,0 +1,37 @@
+## Atividades e Datas de Entregas
+
+|Atividade|Entrega|Status|
+|-------------------|-------|----|
+|Definir Histórias de Usuários|19/09/2017||
+|Definir Casos de Uso e Diagrama|19/09/2017||
+|Definir Requisitos do Portal|26/09/2017|
+|Definir Diagrama de Classes|19/09/2017||
+|Definir Modelo de Navegação|19/09/2017||
+|Definir Modelo de Apresentação|19/09/2017||
+|Definir Estrutura de Componentes|12/09/2017|**Feita**|
+|Definir Arquitetura dos Dados de Pesquisa|26/09/2017||
+|Definir o Layout das Camadas|03/10/2017||
+|Construir templates (.html e .scss)|24/10/2017||
+|Implementar Pesquisa|14/11/2017||
+|Refatoração e Correção do Código|21/11/2017||
+
+**_Marcos:_**
+* 12/09/2017
+* 19/09/2017
+* 26/09/2017
+* 03/10/2017
+* 24/10/2017
+* 14/11/2017
+* 21/11/2017
+
+**_Legenda:_**
+* A fazer - Verificar no Projeto ou nas Issues.
+* Fazendo - Atividade sendo realizada.
+* Feita - Atividade realizada no período definido.
+* Atrasada - Atividade realizada fora do período definido.
+
+## Papéis e Responsáveis
+
+|Papel    |Responsável|
+|---------|-------|
+|Arquiteto|Lucas Vinicios|
