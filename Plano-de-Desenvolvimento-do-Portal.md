@@ -29,6 +29,7 @@
 **_Legenda:_**
 * A fazer - Verificar no Projeto ou nas Issues.
 * Fazendo - Atividade sendo realizada.
+* Em teste - Atividade submetida para testes e/ou validação.
 * Feita - Atividade realizada no período definido.
 * Atrasada - Atividade realizada fora do período definido.
 
