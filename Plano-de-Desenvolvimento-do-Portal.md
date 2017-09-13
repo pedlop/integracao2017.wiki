@@ -15,16 +15,17 @@
 |Implementar Pesquisa|14/11/2017||
 |Refatoração e Correção do Código|21/11/2017||
 
+
 **_Marcos:_**
-* 12/09/2017
-  * Entrega da estrutura de componentes.
-* 19/09/2017
-  * Construção de um protótipo da 3° camada por cada integrante do grupo.
-* 26/09/2017
-* 03/10/2017
-* 24/10/2017
-* 14/11/2017
-* 21/11/2017
+* 12/09/2017 - Entrega da estrutura de componentes.
+* 19/09/2017 
+ * Entrega da especificação de requisitos e design.
+ * Construção de um protótipo da 3° camada por cada integrante do grupo.
+* 26/09/2017 - Entrega da arquitetura dos dados.
+* 03/10/2017 - Entrega do layout das camadas.
+* 24/10/2017 - Construção dos templates.
+* 14/11/2017 - Implementação das pesquisas
+* 21/11/2017 - Refatorar e corrigir o código.
 
 **_Legenda:_**
 * A fazer - Verificar no Projeto ou nas Issues.
