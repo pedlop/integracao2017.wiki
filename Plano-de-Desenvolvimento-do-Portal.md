@@ -18,9 +18,7 @@
 
 **_Marcos:_**
 * 12/09/2017 - Entrega da estrutura de componentes.
-* 19/09/2017 
- * Entrega da especificação de requisitos e design.
- * Construção de um protótipo da 3° camada por cada integrante do grupo.
+* 19/09/2017 - Entrega da especificação de requisitos e design. Construção de um protótipo da 3° camada por cada integrante do grupo.
 * 26/09/2017 - Entrega da arquitetura dos dados.
 * 03/10/2017 - Entrega do layout das camadas.
 * 24/10/2017 - Construção dos templates.
