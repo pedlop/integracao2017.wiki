@@ -39,7 +39,7 @@
 |---------|-------|
 |Gerente de Projeto|Pedro Victor|
 |Gerente de Configuração|Marcos Vinicius|
-|Arquiteto de Software|Lucas Vinicius|
+|Arquiteto de Software|Lucas Vinicios|
 |Engenheiro de Requisitos|Guilherme Alves|
 |Desenvolvimento|João Henrique|
 |Verificação e Validação|Igor Queiroz|
