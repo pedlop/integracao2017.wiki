@@ -2,15 +2,15 @@
 
 |Atividade|Entrega|Status|
 |-------------------|-------|----|
+|Definir Estrutura de Componentes|12/09/2017|**Feita**|
+|Definir Bibliotecas de Componentes HTML|12/09/2017|**Feita**|
 |Definir Histórias de Usuários|19/09/2017|**Atrasada**|
 |Definir Casos de Uso e Diagrama|19/09/2017|**Atrasada**|
-|Definir Requisitos do Portal|26/09/2017|**A fazer**|
 |Definir Diagrama de Classes|19/09/2017|**Atrasada**|
 |Definir Modelo de Navegação|19/09/2017|**Atrasada**|
 |Definir Modelo de Apresentação|19/09/2017|**Atrasada**|
 |Pesquisar Modelos de Busca|19/09/2017|**Fazendo/Em Teste**|
-|Definir Estrutura de Componentes|12/09/2017|**Feita**|
-|Definir Bibliotecas de Componentes HTML|12/09/2017|**Feita**|
+|Definir Requisitos do Portal|26/09/2017|**A fazer**|
 |Definir Arquitetura dos Dados de Pesquisa|26/09/2017|**Feita**|
 |Definir o Layout das Camadas|03/10/2017|**A fazer**|
 |Construir templates (.html e .scss)|24/10/2017|**A fazer**|
