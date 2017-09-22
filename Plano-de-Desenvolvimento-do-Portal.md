@@ -2,18 +2,18 @@
 
 |Atividade|Entrega|Status|
 |-------------------|-------|----|
-|Definir Histórias de Usuários|19/09/2017||
-|Definir Casos de Uso e Diagrama|19/09/2017||
-|Definir Requisitos do Portal|26/09/2017|
-|Definir Diagrama de Classes|19/09/2017||
-|Definir Modelo de Navegação|19/09/2017||
-|Definir Modelo de Apresentação|19/09/2017||
+|Definir Histórias de Usuários|19/09/2017|**A fazer**|
+|Definir Casos de Uso e Diagrama|19/09/2017|**A fazer**|
+|Definir Requisitos do Portal|26/09/2017|**A fazer**|
+|Definir Diagrama de Classes|19/09/2017|**A fazer**|
+|Definir Modelo de Navegação|19/09/2017|**A fazer**|
+|Definir Modelo de Apresentação|19/09/2017|**A fazer**|
 |Pesquisar Modelos de Busca|19/09/2017|**Fazendo/Em Teste**|
 |Definir Estrutura de Componentes|12/09/2017|**Feita**|
 |Definir Bibliotecas de Componentes HTML|12/09/2017|**Feita**|
 |Definir Arquitetura dos Dados de Pesquisa|26/09/2017|**Feita**|
-|Definir o Layout das Camadas|03/10/2017||
-|Construir templates (.html e .scss)|24/10/2017||
+|Definir o Layout das Camadas|03/10/2017|**A fazer**|
+|Construir templates (.html e .scss)|24/10/2017|**A fazer**|
 |Implementar Pesquisa|14/11/2017|**Fazendo/Em Teste**|
 |Refatoração e Correção do Código|21/11/2017||
 
