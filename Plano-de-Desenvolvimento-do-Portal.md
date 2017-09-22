@@ -15,7 +15,7 @@
 |Definir o Layout das Camadas|03/10/2017|**A fazer**|
 |Construir templates (.html e .scss)|24/10/2017|**A fazer**|
 |Implementar Pesquisa|14/11/2017|**Fazendo/Em Teste**|
-|Refatoração e Correção do Código|21/11/2017||
+|Refatoração e Correção do Código|21/11/2017|**A fazer**|
 
 
 **_Marcos:_**
