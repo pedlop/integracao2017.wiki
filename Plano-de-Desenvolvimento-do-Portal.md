@@ -10,7 +10,7 @@
 |Definir Modelo de Navegação|19/09/2017|**Feita**|
 |Definir Modelo de Apresentação|19/09/2017|**Feita**|
 |Pesquisar Modelos de Busca|19/09/2017|**Fazendo/Em Teste**|
-|Definir Requisitos do Portal|26/09/2017|**A fazer**|
+|Definir Requisitos do Portal|26/09/2017|**Atrasada**|
 |Definir Arquitetura dos Dados de Pesquisa|26/09/2017|**Feita**|
 |Definir o Layout das Camadas|03/10/2017|**A fazer**|
 |Construir templates (.html e .scss)|24/10/2017|**A fazer**|
