@@ -4,16 +4,16 @@
 |-------------------|-------|----|
 |Definir Estrutura de Componentes|12/09/2017|**Feita**|
 |Definir Bibliotecas de Componentes HTML|12/09/2017|**Feita**|
-|Definir Histórias de Usuários|19/09/2017|**Atrasada**|
+|Definir Histórias de Usuários|19/09/2017|**Feita**|
 |Definir Casos de Uso e Diagrama|19/09/2017|**Feita**|
 |Definir Diagrama de Classes|19/09/2017|**Feita**|
 |Definir Modelo de Navegação|19/09/2017|**Feita**|
 |Definir Modelo de Apresentação|19/09/2017|**Feita**|
 |Pesquisar Modelos de Busca|19/09/2017|**Fazendo/Em Teste**|
-|Definir Requisitos do Portal|26/09/2017|**Atrasada**|
+|Definir Requisitos do Portal|26/09/2017|**Feita**|
 |Definir Arquitetura dos Dados de Pesquisa|26/09/2017|**Feita**|
-|Definir o Layout das Camadas|03/10/2017|**A fazer**|
-|Construir templates (.html e .scss)|24/10/2017|**A fazer**|
+|Definir o Layout das Camadas|03/10/2017|**Fazendo/Em Teste**|
+|Construir templates (.html e .scss)|24/10/2017|**Fazendo/Em Teste**|
 |Implementar Pesquisa|14/11/2017|**Fazendo/Em Teste**|
 |Refatoração e Correção do Código|21/11/2017|**A fazer**|
 
